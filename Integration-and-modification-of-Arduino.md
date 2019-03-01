@@ -2,4 +2,4 @@ The integration of the Arduino screen was very straightforward. I followed the d
 
 To develop my Arduino library, I used [this tutorial](https://www.arduino.cc/en/Hacking/libraryTutorial). I had to download Netbeans and set up C/C++ on it to do so. To otherwise modify the Paint demo, I familiarized myself with the code and made changes as desired. I first manually made the Clear button, but since I had to make my own library I made that into a function instead.
 
-![Working screen](https://drive.google.com/file/d/13gfxAwZL0ltUACHNz5wVuCODPh4K-DFm/view?usp=sharing)
+![](https://drive.google.com/file/d/13gfxAwZL0ltUACHNz5wVuCODPh4K-DFm/view?usp=sharing)
