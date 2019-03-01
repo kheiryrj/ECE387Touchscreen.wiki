@@ -1,1 +1,1 @@
-Welcome to the ECE387Touchscreen wiki!
+Welcome to the ECE387Touchscreen wiki! For photos and a demo of this project, please check out the [Drive folder](https://drive.google.com/drive/u/1/folders/1HADhqUUfWw9PDP762SulijuPo_V1J4zt). For other information, please see the menu to the right.
