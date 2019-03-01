@@ -1,5 +1,3 @@
 The integration of the Arduino screen was very straightforward. I followed the directions [here](https://learn.adafruit.com/adafruit-2-8-tft-touch-shield-v2/graphics-test) and [here](https://learn.adafruit.com/adafruit-2-8-tft-touch-shield-v2/resistive-touchscreen-paint-demo) to test the screen and pull up the paint demo, which I would later modify to have more colors and use my library. 
 
 To develop my Arduino library, I used [this tutorial](https://www.arduino.cc/en/Hacking/libraryTutorial). I had to download Netbeans and set up C/C++ on it to do so. To otherwise modify the Paint demo, I familiarized myself with the code and made changes as desired. I first manually made the Clear button, but since I had to make my own library I made that into a function instead.
-
-![](https://drive.google.com/file/d/13gfxAwZL0ltUACHNz5wVuCODPh4K-DFm/view?usp=sharing)
